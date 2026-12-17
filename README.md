@@ -23,11 +23,8 @@ Ek retail chain ko har store ke liye har week **stock** aur **staff** plan karna
 ```
 walmart_weekly_sales_forecaster/
 ├── data/
-│   ├── raw/            # original Walmart.csv
-│   └── processed/      # cleaned data
-├── notebooks/          # saare notebooks (01 se 11)
-├── app/                # forecast tool
-├── dashboard/          # dashboard files / screenshots
+│   ├── Walmart.csv
+├── notebooks/          
 ├── .gitignore
 └── README.md
 ```
@@ -37,15 +34,6 @@ walmart_weekly_sales_forecaster/
 |---|---|---|
 | 01 | Business Understanding | Done |
 | 02 | Data Cleaning | In Progress |
-| 03 | EDA + Business Analysis | Pending |
-| 04 | Feature Engineering | Pending |
-| 05 | Hypothesis Testing | Pending |
-| 06 | Baseline Forecasting | Pending |
-| 07 | Statistical Forecasting | Pending |
-| 08 | ML Forecasting | Pending |
-| 09 | Model Evaluation | Pending |
-| 10 | Store Segmentation | Pending |
-| 11 | Forecast Tool + Dashboard | Pending |
 
 ## Data Cleaning Findings (so far)
 - Koi **missing value** nahi hai.
@@ -64,4 +52,4 @@ Python, Pandas, NumPy, Matplotlib/Seaborn, Scikit-learn, Statsmodels, Streamlit
 4. `notebooks/` ke notebooks order mein run karo
 
 ## Author
-Ayush
+Ayush Kumar
