@@ -27,6 +27,8 @@ A retail chain needs to plan **stock** and **staff** for each store every week. 
 walmart_weekly_sales_forecaster/
 ├── data/
 │   └── Walmart.csv
+│   └── cleaned.csv
+│   └── cleaned.pkl
 ├── notebooks/
 ├── .gitignore
 └── README.md
@@ -37,7 +39,9 @@ walmart_weekly_sales_forecaster/
 | # | Notebook | Status |
 |---|---|---|
 | 01 | Business Understanding | Completed |
-| 02 | Data Cleaning | In Progress |
+| 02 | Data Cleaning | Completed |
+| 03 | EDA | Completed |
+| 04 | SQL Analysis | In progress |
 
 ## Data Cleaning Findings (So Far)
 
